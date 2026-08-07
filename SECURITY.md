@@ -36,4 +36,6 @@ used. For `ipfs.io` and `dweb.link`, follow the [abuse policy](https://docs.ipfs
 
 For normal bugs, [open an issue](https://github.com/ipfs/ipfs-docs/issues/new/choose).
 
-This repository follows the [IPFS project security policy](https://github.com/ipfs/community/blob/master/SECURITY.md).
+This repository follows the [IPFS project security policy][def].
+
+[def]: https://github.com/ipfs/community/blob/master/SECURITY.md
